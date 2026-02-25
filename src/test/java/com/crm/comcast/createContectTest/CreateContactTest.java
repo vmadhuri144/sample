@@ -15,6 +15,10 @@ public class CreateContactTest extends BaseClass {
 			public void createContactWithDate() {
 				System.out.println("=======createcontact with date and verify=======");
 			}
+			@Test
+			public void createContactWithDate2() {
+				System.out.println("=======createcontact with date and verify=======");
+			}
 			
 
 		}
