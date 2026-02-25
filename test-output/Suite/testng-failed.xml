@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="practice.contacttest.CreateContactWithOrgTest">
+        <methods>
+          <include name="createcontactwithorgtest"/>
+        </methods>
+      </class> <!-- practice.contacttest.CreateContactWithOrgTest -->
+      <class name="practice.orgtest.CreateNewOrganizationWithTypeAndIndustryDDTest">
+        <methods>
+          <include name="createorgtest"/>
+        </methods>
+      </class> <!-- practice.orgtest.CreateNewOrganizationWithTypeAndIndustryDDTest -->
+      <class name="practice.contacttest.CreateContactTest">
+        <methods>
+          <include name="createcontacttest"/>
+        </methods>
+      </class> <!-- practice.contacttest.CreateContactTest -->
+      <class name="practice.contacttest.CreateContactWithSupportTest">
+        <methods>
+          <include name="createContactwithSupportdate"/>
+        </methods>
+      </class> <!-- practice.contacttest.CreateContactWithSupportTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
